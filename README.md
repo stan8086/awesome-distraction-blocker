@@ -43,6 +43,7 @@ This list is a collection of applications, tools, and resources for blocking dis
 
 - [StayFocusd](https://chrome.google.com/webstore/detail/stayfocusd/laankejkbhbdhmipfmgcngdelahlfoji) - [Review](https://productivity.directory/stayfocusd) - Increase your productivity by limiting the amount of time spent on time-wasting websites.
 - [Freedom](https://freedom.to/) - [Review](https://productivity.directory/freedom) - Block distractions on all of your devices.
+- [Instagram Unreeled](https://github.com/Toolbloxindex/instagram-unreeled) - A free and open-source userscript that hides Reels, Explore and the home feed while keeping direct messages and Stories.
 
 ### Mobile Apps
 
