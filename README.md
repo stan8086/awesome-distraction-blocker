@@ -48,6 +48,7 @@ This list is a collection of applications, tools, and resources for blocking dis
 
 - [Forest](https://www.forestapp.cc/) - [Review](https://productivity.directory/forest) - Stay focused, be present, and turn your focused moments into a lovely forest.
 - [Offtime](http://offtime.co/) - Disconnect from smartphone overuse.
+- [ReClaim](https://play.google.com/store/apps/details?id=com.reclaim.launcher) - Free minimalist Android launcher with a text-only home screen, intention reminders before opening apps, timed and scheduled app blocking, daily and weekly limits, and hidden apps.
 
 ## Articles and Guides
 
