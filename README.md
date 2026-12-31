@@ -48,6 +48,7 @@ This list is a collection of applications, tools, and resources for blocking dis
 
 - [Forest](https://www.forestapp.cc/) - [Review](https://productivity.directory/forest) - Stay focused, be present, and turn your focused moments into a lovely forest.
 - [Offtime](http://offtime.co/) - Disconnect from smartphone overuse.
+- [PurposeGate](https://purposegate.com/) - iPhone app that puts a short pause and a question in front of the apps you choose, during the hours you choose.
 
 ## Articles and Guides
 
